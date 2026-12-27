@@ -15,3 +15,7 @@ build/
 *.p12
 *.cer
 ExportOptions.plist
+
+# Local build output (custom derivedDataPath)
+dd/
+ddR/

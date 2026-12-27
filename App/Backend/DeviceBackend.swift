@@ -69,6 +69,8 @@ final class DeviceBackend: GridBackend {
         //     hangs) — then respring. Stock root grid is not restored live on
         //     iOS 17+, so revert = respring/reboot.
         // Gated until linked and verified on hardware, so canApply stays false.
+        // The grid-model ivar offsets for 24A446 must be recovered offline from
+        // the dyld shared cache first — see docs/research/grid-payload.md.
         // Do NOT invent or call any kernel/RemoteCall API here.
         throw GridBackendError.unsupported(
             "Live apply isn't wired in this build. See docs/DEVICE.md."
