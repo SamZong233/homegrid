@@ -26,6 +26,13 @@ and `iPhone19,4`). The earlier iOS 26 / DarkSword wave is out of scope.
   Home-grid relayout can hang SpringBoard if done wrong — see
   [`docs/DEVICE.md`](docs/DEVICE.md) for the mechanism and the pitfall.
 
+## Screenshots
+
+Running in the iOS 27.0 Simulator (iPhone 18 Pro) on `PreviewBackend`, with the
+live layout preview:
+
+![HomeGrid](docs/screenshots/homegrid.png)
+
 ## Build
 
 ```sh
